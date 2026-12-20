@@ -66,15 +66,26 @@
           <div class="policy-block">
             <h3>4. Analytics</h3>
             <p>
-              On versions that offer Share Usage Statistics, this option is off by default. If you turn it on
-              in the app’s Privacy settings and iCloud is available, the app sends daily usage counts to Apple CloudKit.
-              The counts cover swipe decisions, confirmed deletions, cleanup goals, and rewarded ad interactions.
-              Reports include the date, your device’s region setting, the app version, and a randomly generated
-              installation identifier used to count distinct installations. We use these reports to improve the app.
-              We keep these usage statistics separate from advertising and do not use them for cross-app tracking.
-              Photos, videos, filenames, and photo library identifiers stay on your device. You can stop future
-              reporting at any time by turning off Share Usage Statistics. Turning it off also clears counts waiting
-              to be sent from your device. Counts already sent remain in CloudKit for historical reporting.
+              Share Usage Statistics is optional and off by default. You can decline it and still use the cleanup
+              tools. If you agree and iCloud is available, the app sends daily reports to Apple CloudKit. Earlier
+              versions report swipe decisions, deletions, cleanup goals and ad interactions. Starting with version
+              3.1.834, the app asks for permission before sharing the expanded statistics described below.
+            </p>
+            <p>
+              Reports include session counts and active time, return visits, categories used, swipe decisions,
+              photo matching, deletion counts and estimated file sizes, and opens from reminders or event links.
+              They also include ad placements, impressions, clicks, reward use, estimated ad revenue and activity
+              after ads, such as continuing a cleanup or moving the app to the background. We record when offers
+              appear and how people respond, including purchase attempts, cancellations, completed purchases and
+              restore outcomes. These reports do not contain payment details or transaction identifiers.
+            </p>
+            <p>
+              Each report includes the date, device region, app version and a random installation identifier
+              so we can measure repeat use and understand which features work well. We use these statistics for
+              analytics, not for cross-app tracking or ad targeting. Photos, videos, filenames and photo library
+              identifiers stay on your device. Turn off Share Usage Statistics in Settings &gt; Privacy to stop
+              future reporting and clear pending reports and the local analytics identifier. Reports already
+              sent remain in CloudKit for historical analysis.
             </p>
           </div>
           <div class="policy-block">
